@@ -1,0 +1,17 @@
+{
+ "mode": "final_test",
+ "time_utc": "2026-12-14T18:24:59Z",
+ "python": "3.13.16",
+ "nnunetv2": "2.8.1",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpus": [
+  "Tesla T4",
+  "Tesla T4"
+ ],
+ "data_root": "/kaggle/input/notebooks/sanalall/vesselgard-preprocessing/arcade_vesselgard",
+ "trainer": "nnUNetTrainer_VG100ep",
+ "epochs": 100,
+ "ckpt_every": 10,
+ "compile": false
+}
