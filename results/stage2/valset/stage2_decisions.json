@@ -1,0 +1,42 @@
+{
+ "r_ref_lesion_recall_study1": 0.6878787878787879,
+ "ref_recall_pixel": 0.582105075621512,
+ "thresholds": {
+  "Network-score filter": 0.3890737599879503,
+  "Random forest": 0.32381645413467347,
+  "XGBoost": 0.14797672212123855,
+  "Stacking": 0.2914385390787212
+ },
+ "reached": {
+  "Network-score filter": true,
+  "Random forest": true,
+  "XGBoost": true,
+  "Stacking": true
+ },
+ "ens_calibration": {
+  "threshold": 0.34,
+  "min_area": 200,
+  "precision": 0.7060757775661357,
+  "recall": 0.5836627680218028,
+  "f1": 0.6390599771979887,
+  "iou": 0.46957247673724906
+ },
+ "features": [
+  "mean_p1",
+  "max_p1",
+  "mean_p2",
+  "max_p2",
+  "mean_p3",
+  "max_p3",
+  "area",
+  "elong",
+  "border_dist",
+  "cnr_raw",
+  "cnr_enh",
+  "frangi_raw",
+  "cx",
+  "cy"
+ ],
+ "rf_oob_error_mean": 0.16687500000000002,
+ "note": "thresholds are chosen on out-of-fold valset scores; valset numbers of stage 2 are cross-validated estimates"
+}

@@ -1,0 +1,106 @@
+[
+ {
+  "pair": "Ensemble (mean of 3) - Study 1",
+  "per_image_F1_diff_ci": [
+   -0.00582304433492828,
+   -0.0236676407944507,
+   0.0108937358131187
+  ],
+  "lesion_mcnemar_iou0.1": {
+   "b_only": 15,
+   "a_only": 19,
+   "p": 0.6075913612730801
+  }
+ },
+ {
+  "pair": "Network-score filter - Study 1",
+  "per_image_F1_diff_ci": [
+   -0.002662498068778721,
+   -0.021976679906412583,
+   0.015706616589226344
+  ],
+  "lesion_mcnemar_iou0.1": {
+   "b_only": 14,
+   "a_only": 14,
+   "p": 1.0
+  }
+ },
+ {
+  "pair": "Random forest - Study 1",
+  "per_image_F1_diff_ci": [
+   0.009138944376289941,
+   -0.006944480219971302,
+   0.025875840503212965
+  ],
+  "lesion_mcnemar_iou0.1": {
+   "b_only": 15,
+   "a_only": 15,
+   "p": 1.0
+  }
+ },
+ {
+  "pair": "XGBoost - Study 1",
+  "per_image_F1_diff_ci": [
+   0.007121554163141918,
+   -0.009811447007934907,
+   0.02464115773478069
+  ],
+  "lesion_mcnemar_iou0.1": {
+   "b_only": 16,
+   "a_only": 16,
+   "p": 1.0
+  }
+ },
+ {
+  "pair": "Stacking - Study 1",
+  "per_image_F1_diff_ci": [
+   0.008224595417533781,
+   -0.008296649265869155,
+   0.0253117382061006
+  ],
+  "lesion_mcnemar_iou0.1": {
+   "b_only": 16,
+   "a_only": 15,
+   "p": 1.0
+  }
+ },
+ {
+  "pair": "Random forest - Network-score filter",
+  "per_image_F1_diff_ci": [
+   0.011801442445068663,
+   -0.0010275036228278342,
+   0.027006698258677048
+  ],
+  "lesion_mcnemar_iou0.1": {
+   "b_only": 10,
+   "a_only": 10,
+   "p": 1.0
+  }
+ },
+ {
+  "pair": "XGBoost - Network-score filter",
+  "per_image_F1_diff_ci": [
+   0.009784052231920637,
+   -0.00285256337889378,
+   0.024512709066218077
+  ],
+  "lesion_mcnemar_iou0.1": {
+   "b_only": 9,
+   "a_only": 9,
+   "p": 1.0
+  }
+ },
+ {
+  "pair": "Stacking - Network-score filter",
+  "per_image_F1_diff_ci": [
+   0.010887093486312505,
+   -0.0015498866210743594,
+   0.025562966685457707
+  ],
+  "lesion_mcnemar_iou0.1": {
+   "b_only": 9,
+   "a_only": 8,
+   "p": 1.0
+  }
+ }
+]
