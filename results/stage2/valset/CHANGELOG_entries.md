@@ -1,0 +1,1 @@
+- 2026-12-14 [stage2/valset] Stage 2 valset (candidates of the 3-study ensemble, GroupKFold(5) by cluster): lesion precision@0.1 at Study 1 recall 0.688: Study 1 0.662, Study 2 0.530, Study 3 0.557, Ensemble (mean of 3) 0.751, Network-score filter 0.728, Random forest 0.767, XGBoost 0.747, Stacking 0.760. Best stage-2 method on valset: Random forest.

@@ -1,0 +1,2 @@
+- 2026-12-14 [calibrate] REF_RECALL = 0.5821 fixed from Study 1 valset (F1-optimal point) before looking at Studies 2/3.
+- 2026-12-14 [calibrate] Valset per-image F1: study1 0.5844, study2 0.5423, study3 0.5460. Best = study1.

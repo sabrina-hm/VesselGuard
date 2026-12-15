@@ -1,0 +1,14 @@
+{
+ "mode": "calibrate",
+ "time_utc": "2026-12-14T07:35:04Z",
+ "python": "3.13.18",
+ "nnunetv2": "2.8.1",
+ "torch": "2.11.0+cpu",
+ "cuda": null,
+ "gpus": [],
+ "data_root": "/kaggle/input/notebooks/sanalall/vesselgard-preprocessing/arcade_vesselgard",
+ "trainer": "nnUNetTrainer_VG100ep",
+ "epochs": 100,
+ "ckpt_every": 10,
+ "compile": false
+}

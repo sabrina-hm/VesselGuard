@@ -1,0 +1,9 @@
+{
+ "mode": "valset",
+ "time_utc": "2026-12-14T09:40:22Z",
+ "python": "3.13.18",
+ "xgboost": "3.4.1",
+ "scikit-learn": "1.6.1",
+ "scikit-image": "0.25.2",
+ "numpy": "2.1.3"
+}
