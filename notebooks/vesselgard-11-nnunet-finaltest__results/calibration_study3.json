@@ -1,0 +1,13 @@
+{
+ "best": {
+  "threshold": 0.3,
+  "min_area": 0,
+  "precision": 0.6806538026872044,
+  "recall": 0.548107897283789,
+  "f1": 0.6072320199724738,
+  "iou": 0.43598935980741943
+ },
+ "objective": "precision",
+ "protocol": "pooled",
+ "min_recall": 0.582105075621512
+}
