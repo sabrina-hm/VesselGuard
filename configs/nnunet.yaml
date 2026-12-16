@@ -1,0 +1,29 @@
+# README_team.md §2.1 (frozen). Identical for Study 1, 2 and 3; only the dataset id (input pixels) changes.
+framework: nnunetv2
+nnunetv2_version: "2.8.1"
+planner: nnUNetPlannerResEncM
+plans: nnUNetResEncUNetMPlans
+configuration: 2d
+fold: 0                       # = manifests/nnunet_splits_final_stenosis.json (train = trainset, val = valset)
+task: stenosis                # binary {0: background, 1: stenosis}
+datasets: {study1: 501, study2: 502, study3: 503}
+channels: {study1: [raw, raw], study2: [enh, enh], study3: [raw, enh]}
+normalization: ZScoreNormalization (per image, per channel), use_mask_for_norm false   # asserted in notebooks 10/11
+trainer: nnUNetTrainer_250epochs   # used for ALL three studies (decision after the pilot, CHANGELOG 2026-12-11)
+second_run: none              # planned (README §2.4) but cancelled for lack of GPU quota; all results use run 1 (CHANGELOG 2026-12-12)
+loss: Dice + CE, deep supervision (nnU-Net default)
+optimizer: {type: SGD, nesterov: true, momentum: 0.99, lr: 0.01, schedule: poly, weight_decay: 3.0e-5}
+iterations_per_epoch: 250
+foreground_oversampling: 0.33
+augmentation: nnU-Net default
+validation_output: --npz
+checkpoint_every_epochs: 50   # nnU-Net default; notebook 11 stops a run only right after a checkpoint
+runtime:                      # not part of the model; same for all studies, logged in CHANGELOG
+  nnUNet_compile: false
+  nnUNet_n_proc_DA: from pilot (results/pilot_timing.json)
+  hardware: Kaggle 2x Tesla T4, 4 CPU cores
+calibration:
+  split: valset only
+  ref_recall: recall of Study 1 at its max pooled-F1 point (fixed before Studies 2-3)
+  objective: max pooled pixel precision with recall >= ref_recall
+  grid: vesselgard_metrics.calibrate defaults (threshold 0.30-0.90 step 0.02 x min_area {0,10,25,50,100,150,200})

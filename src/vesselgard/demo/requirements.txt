@@ -1,0 +1,8 @@
+# VesselGard demo (laptop). Python 3.10 to 3.13; 3.12 recommended.
+# torch comes with nnunetv2 (on Linux, install the CPU build first: see README_DEMO.txt).
+nnunetv2==2.8.1
+gradio==6.33.0
+opencv-python-headless
+scikit-image
+scipy
+pandas
