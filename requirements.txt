@@ -1,0 +1,14 @@
+# Versions used on Kaggle (Python 3.10/3.11, CUDA, 2x Tesla T4)
+nnunetv2==2.8.1          # brings torch
+segmentation-models-pytorch
+scikit-learn
+xgboost
+scikit-image
+opencv-python-headless
+scipy
+pandas
+numpy
+matplotlib
+pyyaml
+# demo only
+gradio==6.33.0

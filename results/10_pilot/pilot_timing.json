@@ -1,0 +1,97 @@
+{
+ "nnunetv2": "2.8.1",
+ "torch": "2.11.0+cu130",
+ "gpu": "Tesla T4",
+ "n_gpu": 2,
+ "cpu_cores": 4,
+ "plans_2d_sha": "a74553a8b26605cf",
+ "pilot": [
+  {
+   "dataset": 501,
+   "n_proc_DA": 2,
+   "parallel_runs": 2,
+   "epoch_times_s": [
+    350.55,
+    367.2,
+    368.95,
+    369.28,
+    370.24
+   ],
+   "median_epoch_s_excl_first": 369.115,
+   "wall_s": 1970.3147733211517
+  },
+  {
+   "dataset": 502,
+   "n_proc_DA": 2,
+   "parallel_runs": 2,
+   "epoch_times_s": [
+    345.94,
+    358.37,
+    360.69,
+    361.31,
+    361.39
+   ],
+   "median_epoch_s_excl_first": 361.0,
+   "wall_s": 1970.3147733211517
+  },
+  {
+   "dataset": 501,
+   "n_proc_DA": 4,
+   "parallel_runs": 2,
+   "epoch_times_s": [
+    363.29,
+    368.43,
+    371.18,
+    371.49,
+    371.89
+   ],
+   "median_epoch_s_excl_first": 371.33500000000004,
+   "wall_s": 1980.8244187831879
+  },
+  {
+   "dataset": 502,
+   "n_proc_DA": 4,
+   "parallel_runs": 2,
+   "epoch_times_s": [
+    361.13,
+    360.52,
+    361.41,
+    361.31,
+    362.32
+   ],
+   "median_epoch_s_excl_first": 361.36,
+   "wall_s": 1980.8244187831879
+  }
+ ],
+ "budget": [
+  {
+   "epochs": 250,
+   "trainer": "nnUNetTrainer_250epochs",
+   "train_h_per_study": 25.63,
+   "sessions_per_pair": 3,
+   "gpu_h_all_three": 54.3,
+   "fits": false
+  },
+  {
+   "epochs": 150,
+   "trainer": "nnUNetTrainer_150epochs",
+   "train_h_per_study": 15.38,
+   "sessions_per_pair": 2,
+   "gpu_h_all_three": 32.8,
+   "fits": false
+  },
+  {
+   "epochs": 100,
+   "trainer": "nnUNetTrainer_100epochs",
+   "train_h_per_study": 10.25,
+   "sessions_per_pair": 1,
+   "gpu_h_all_three": 21.6,
+   "fits": true
+  }
+ ],
+ "recommended_trainer": "nnUNetTrainer_100epochs",
+ "recommended_n_proc_DA": 2,
+ "epoch_s_parallel": 369.115,
+ "nnUNet_compile": "f",
+ "time_utc": "2026-12-10T21:30:27Z"
+}

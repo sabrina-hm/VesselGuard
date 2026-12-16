@@ -1,0 +1,8 @@
+{
+ "combo": "S1+S2+S3",
+ "model": "net",
+ "thr": 0.4741174757480621,
+ "R1_study1": 0.6909090909090909,
+ "rule": "max OOF valset lesion precision @IoU0.1 with recall >= Study 1 recall",
+ "time_utc": "2026-12-14T14:13:13Z"
+}

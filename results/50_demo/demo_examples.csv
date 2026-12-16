@@ -1,0 +1,25 @@
+frame,model,lesions_found,annotated_found,annotated,false_lesions,pixel_f1
+stenosis_train_192,Study 1,2,1,1,1,0.405486498071153
+stenosis_train_192,Study 2,2,1,1,1,0.7700117141741507
+stenosis_train_192,Study 3,3,0,1,3,0.11774744027303755
+stenosis_train_192,Ensemble,2,1,1,1,0.46821469356680623
+stenosis_train_551,Study 1,1,1,1,0,0.8029621793176408
+stenosis_train_551,Study 2,1,1,1,0,0.7200447928331467
+stenosis_train_551,Study 3,1,1,1,0,0.7768194070080863
+stenosis_train_551,Ensemble,1,1,1,0,0.7803963577932512
+stenosis_train_792,Study 1,1,1,6,0,0.4178515007898894
+stenosis_train_792,Study 2,1,1,6,0,0.11401648998822143
+stenosis_train_792,Study 3,3,3,6,0,0.5597439544807966
+stenosis_train_792,Ensemble,2,2,6,0,0.46622264509990485
+stenosis_train_861,Study 1,1,1,1,0,0.7843450479233227
+stenosis_train_861,Study 2,1,1,1,0,0.7285774588433939
+stenosis_train_861,Study 3,1,1,1,0,0.7662866449511401
+stenosis_train_861,Ensemble,1,1,1,0,0.7611269906084116
+stenosis_train_930,Study 1,2,1,1,1,0.687304347826087
+stenosis_train_930,Study 2,1,1,1,0,0.6356444858073522
+stenosis_train_930,Study 3,3,1,1,2,0.7283737024221453
+stenosis_train_930,Ensemble,1,1,1,0,0.7591733445803458
+stenosis_val_14,Study 1,3,3,4,0,0.8014208777357625
+stenosis_val_14,Study 2,3,3,4,0,0.6372984638821887
+stenosis_val_14,Study 3,2,2,4,0,0.7097083883355334
+stenosis_val_14,Ensemble,2,2,4,0,0.7012560159643151
