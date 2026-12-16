@@ -1,0 +1,6 @@
+,count,count,count,share,share,share,per_image,per_image,per_image
+group,on vessel,off vessel,near border,on vessel,off vessel,near border,on vessel,off vessel,near border
+study,,,,,,,,,
+1,133,35,3,0.778,0.205,0.018,0.443,0.117,0.01
+2,291,102,3,0.735,0.258,0.008,0.97,0.34,0.01
+3,247,72,3,0.767,0.224,0.009,0.823,0.24,0.01

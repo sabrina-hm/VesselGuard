@@ -1,0 +1,15 @@
+frame,identical,max_abs_diff,pct_pixels_differ,check,study,mean_abs_diff,mask_agreement_dice
+stenosis_train_192,True,0.0,0.0,enhancement,,,
+stenosis_train_551,True,0.0,0.0,enhancement,,,
+stenosis_train_792,True,0.0,0.0,enhancement,,,
+stenosis_train_861,True,0.0,0.0,enhancement,,,
+stenosis_train_930,True,0.0,0.0,enhancement,,,
+stenosis_train_102,,0.01053580641746521,,prediction,1.0,1.0035586228696047e-06,0.9997212155004181
+stenosis_train_103,,0.004505783319473267,,prediction,1.0,1.0023243248724611e-06,0.9996718083360683
+stenosis_train_112,,0.00200575590133667,,prediction,1.0,3.583006673579803e-07,1.0
+stenosis_train_102,,0.0016825199127197266,,prediction,2.0,2.4893935801628686e-07,1.0
+stenosis_train_103,,0.0016398727893829346,,prediction,2.0,2.9963615588712855e-07,1.0
+stenosis_train_112,,0.0033121705055236816,,prediction,2.0,8.013619776647829e-07,1.0
+stenosis_train_102,,0.0039899349212646484,,prediction,3.0,7.02507520600193e-07,0.9997014034040012
+stenosis_train_103,,0.0028042495250701904,,prediction,3.0,1.2903824426757637e-06,1.0
+stenosis_train_112,,0.0018587708473205566,,prediction,3.0,5.249363539405749e-07,1.0

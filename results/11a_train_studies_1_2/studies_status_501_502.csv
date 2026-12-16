@@ -1,0 +1,3 @@
+dataset,trainer,finished,valset_npz,valset_dice_fg_nnunet
+501,nnUNetTrainer_250epochs,True,193,0.6013193579013759
+502,nnUNetTrainer_250epochs,True,193,0.5817715040633284

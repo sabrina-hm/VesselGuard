@@ -1,0 +1,32 @@
+{
+ "ref_recall": 0.5977229281728051,
+ "objective": "precision",
+ "protocol": "pooled",
+ "trainer": "nnUNetTrainer_250epochs",
+ "best": {
+  "study1": {
+   "threshold": 0.3,
+   "min_area": 200,
+   "precision": 0.6990224289487169,
+   "recall": 0.5977229281728051,
+   "f1": 0.6444160078076737,
+   "iou": 0.4753788857933385
+  },
+  "study2": {
+   "threshold": 0.3,
+   "min_area": 0,
+   "precision": 0.6876611333452001,
+   "recall": 0.5766639862480077,
+   "f1": 0.6272902502645115,
+   "iou": 0.4569722407707717
+  },
+  "study3": {
+   "threshold": 0.3,
+   "min_area": 0,
+   "precision": 0.6905468591177069,
+   "recall": 0.5724603835727252,
+   "f1": 0.6259832984067143,
+   "iou": 0.4555863823786385
+  }
+ }
+}

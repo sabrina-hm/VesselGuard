@@ -1,0 +1,4 @@
+job,dataset,trainer,status,valset_dice_nnunet
+Study 1 run 1,501,nnUNetTrainer_250epochs,finished,0.6013
+Study 2 run 1,502,nnUNetTrainer_250epochs,finished,0.5818
+Study 3 run 1,503,nnUNetTrainer_250epochs,finished,0.5763

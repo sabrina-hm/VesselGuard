@@ -1,0 +1,13 @@
+{
+ "ref_recall": 0.5977229281728051,
+ "rule": "recall of Study 1 at its max pooled-F1 point on valset",
+ "study1_maxf1_point": {
+  "threshold": 0.3,
+  "min_area": 200,
+  "precision": 0.6990224289487169,
+  "recall": 0.5977229281728051,
+  "f1": 0.6444160078076737,
+  "iou": 0.4753788857933385
+ },
+ "time_utc": "2026-12-14T10:28:47Z"
+}

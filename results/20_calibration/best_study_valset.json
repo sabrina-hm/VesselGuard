@@ -1,0 +1,9 @@
+{
+ "best_study": 1,
+ "criterion": "valset per-image mean F1",
+ "per_image_f1": {
+  "study1": 0.6030378834741432,
+  "study2": 0.5893960351627578,
+  "study3": 0.5819773853982537
+ }
+}

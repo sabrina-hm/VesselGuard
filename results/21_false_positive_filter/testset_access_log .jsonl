@@ -1,0 +1,5 @@
+{"study": "study1", "time_utc": "2026-12-14T10:58:06Z", "note": "final \u00b7 nnUNetTrainer_250epochs \u00b7 checkpoint_final \u00b7 thr 0.3 min_area 200"}
+{"study": "study2", "time_utc": "2026-12-14T11:03:08Z", "note": "final \u00b7 nnUNetTrainer_250epochs \u00b7 checkpoint_final \u00b7 thr 0.3 min_area 0"}
+{"study": "study3", "time_utc": "2026-12-14T11:07:49Z", "note": "final \u00b7 nnUNetTrainer_250epochs \u00b7 checkpoint_final \u00b7 thr 0.3 min_area 0"}
+{"study": "stage2", "time_utc": "2026-12-14T14:14:19Z", "note": "final \u00b7 headline S1+S2+S3/net @ 0.4741; all 16 pre-specified variants applied once"}
+{"study": "ensemble", "time_utc": "2026-12-14T14:14:19Z", "note": "final \u00b7 mean of 3 study maps, thr 0.34 min_area 200"}
